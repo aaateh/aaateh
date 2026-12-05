@@ -14,9 +14,9 @@ Custom widgets for [Pock](https://pock.app) — the Touch Bar manager for MacBoo
 ---
 
 ### 2. 📊 ПРОЦ / ОПЕР
-![ПРОЦ/ОПЕР](assets/pock-stats.png)
-Нагрузка процессора и памяти в двух строках. Значения кешируются — не пропадают при пробуждении. Обновление раз в 15 секунд.
-→ [Репозиторий](https://github.com/aaateh/pock-stats-widget) · [Скачать .pock](https://github.com/aaateh/pock-stats-widget/releases/tag/v1.0.0)
+![CPU / RAM](assets/pock-stats.png)
+Нагрузка процессора и памяти в двух строках. Значения кешируются — не пропадают при пробуждении. Обновление раз в 15 секунд. Подписи строк настраиваются файлом stats-labels.txt рядом с виджетом (по умолчанию CPU / RAM, можно «ПРОЦ» / «ОПЕР»).
+→ [Репозиторий](https://github.com/aaateh/pock-stats-widget) · [Скачать .pock](https://github.com/aaateh/pock-stats-widget/releases/tag/v1.1.0)
 
 ---
 
