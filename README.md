@@ -1,0 +1,34 @@
+# Привет, я [aaateh](https://github.com/aaateh) 👋
+
+## 🔥 Кастомные виджеты Pock для Touch Bar
+
+Custom widgets for [Pock](https://pock.app) — the Touch Bar manager for MacBook Pro. Все написаны на Swift, собираются без Xcode, лицензия MIT.
+
+### 🔔 Уведомления OpenChamber
+![Уведомления OpenChamber](assets/pock-openchamber.png)
+Мигающий «?» (вопрос) / «!» (подтверждение) + кубик-кнопка; «✓N» — завершившиеся сессии. Клик по галочке — сброс, по остальному — открыть приложение.
+→ [Репозиторий](https://github.com/aaateh/pock-openchamber-widget) · [Скачать .pock](https://github.com/aaateh/pock-openchamber-widget/releases/tag/v1.0.0)
+
+### 📊 ПРОЦ / ОПЕР
+![ПРОЦ/ОПЕР](assets/pock-stats.png)
+Нагрузка процессора и памяти в двух строках. Значения кешируются — не пропадают при пробуждении. Обновление раз в 15 секунд.
+→ [Репозиторий](https://github.com/aaateh/pock-stats-widget) · [Скачать .pock](https://github.com/aaateh/pock-stats-widget/releases/tag/v1.0.0)
+
+### 🔋 Батарейка + дата
+![Батарейка + дата](assets/pock-batterydate.png)
+Крупная батарейка с уровнем заряда и процентом, дата под ней. Выравнивание по центру.
+→ [Репозиторий](https://github.com/aaateh/pock-batterydate-widget) · [Скачать .pock](https://github.com/aaateh/pock-batterydate-widget/releases/tag/v1.0.0)
+
+### 🚀 Dock Enhanced
+![Dock Enhanced](assets/pock-dock-enhanced.png)
+Улучшенный Dock-виджет: скрывайте приложения по списку (по умолчанию Chrome), бейджи непрочитанных как в Dock, меню долгого нажатия (Quit / Force Quit / Show all windows).
+→ [Репозиторий](https://github.com/aaateh/pock-dock-widget-enhanced)
+
+### Установка
+1. Скачай `.pock` из Releases виджета.
+2. Двойной клик по файлу — виджет появится в Pock.
+3. Включи его в **Настройки Pock → Виджеты**.
+
+Требования: MacBook Pro с Touch Bar, [Pock](https://pock.app) 0.9+. Для Dock Enhanced также нужно разрешение «Универсальный доступ» для Pock (ради бейджей).
+
+Лицензия: MIT.
