@@ -34,6 +34,12 @@ Custom widgets for [Pock](https://pock.app) — the Touch Bar manager for MacBoo
 
 ---
 
+### 5. 📋 Буфер обмена
+![Буфер обмена](assets/pock-clipboard.png)
+Текст из буфера — 1–3 строки с авто-подгоном — и миниатюра картинки. Клик по виджету — вставка (⌘V), 🔒 — приватное содержимое. Фиксированная ширина не сдвигает соседей.
+→ [Репозиторий](https://github.com/aaateh/pock-clipboard-widget) · [Скачать .pock](https://github.com/aaateh/pock-clipboard-widget/releases/tag/v1.0.0)
+---
+
 ### Установка
 1. Скачай `.pock` из Releases виджета.
 2. Двойной клик по файлу — виджет появится в Pock.
